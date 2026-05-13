@@ -1,26 +1,27 @@
 .animated-card {
-  background: linear-gradient(
-    120deg,
-    #7c3aed,
-    #2563eb,
-    #db2777,
-    #9333ea,
-    #06b6d4
-  );
-  background-size: 400% 400%;
-  animation: gradientMove 8s ease infinite;
+
+    background: linear-gradient(
+   
+     120deg,#7c3aed, #2563eb, #db2777, #9333ea, #06b6b4
+    );
+    background-size: 400% 400%;
+    animation: gradientMoveAnimation 8s ease infinite;
 }
 
-@keyframes gradientMove {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
+@keyframes gradientMoveAnimation {
+    
+    0% {
+    
+        background-position: 0% 50%;
+    }
+    
+    50% {
+    
+        background-position: 100% 50%;
+    }
+    
+    100% {
+    
+        background-position: 0% 50%;
+    }
 }
